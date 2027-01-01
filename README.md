@@ -1,5 +1,7 @@
 # dmEdit — releases
 
+[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/mdalacu)
+
 **dmEdit** is a full-screen text editor and file manager for the terminal by
 **Dalacu Marius** — [sites.google.com/site/dmsimpleapps](https://sites.google.com/site/dmsimpleapps).
 
@@ -33,3 +35,10 @@ Every release lists the SHA-256 of each file.
 Open an [issue](https://github.com/mdalacu/dmEdit-releases/issues) with
 the dmEdit version (`dmEdit --version`), the system, and what you
 did; `dmEdit --paths` shows where dmEdit keeps its files.
+
+## Support dmEdit
+
+dmEdit is free, at home and at work, with nothing kept back. If it saves
+you time, you can buy me a coffee. It helps me keep working on it. Thank you!
+
+<a href="https://buymeacoffee.com/mdalacu"><img alt="Buy me a coffee" src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black&style=for-the-badge"></a>
